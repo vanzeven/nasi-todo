@@ -23,18 +23,18 @@ func main() {
 	log.Fatalln(app.Listen(fmt.Sprintf(":%v", port)))
 }
 
-func indexHandler(c *fiber.Ctx) error {
+func indexHandler(c fiber.Ctx) error {
 	return c.SendString("Hello, World!")
 }
 
-func postHandler(c *fiber.Ctx) error {
+func postHandler(c fiber.Ctx) error {
 	return c.SendString("Hello, World!")
 }
 
-func putHandler(c *fiber.Ctx) error {
+func putHandler(c fiber.Ctx) error {
 	return c.SendString("Hello, World!")
 }
 
-func deleteHandler(c *fiber.Ctx) error {
+func deleteHandler(c fiber.Ctx) error {
 	return c.SendString("Hello, World!")
 }
