@@ -2,7 +2,10 @@ module nasi-todo
 
 go 1.26
 
-require github.com/gofiber/fiber/v3 v3.2.0
+require (
+	github.com/gofiber/fiber/v3 v3.2.0
+	github.com/lib/pq v1.12.3
+)
 
 require (
 	dario.cat/mergo v1.0.2 // indirect
@@ -14,6 +17,8 @@ require (
 	github.com/fsnotify/fsnotify v1.9.0 // indirect
 	github.com/gobwas/glob v0.2.3 // indirect
 	github.com/gofiber/schema v1.7.1 // indirect
+	github.com/gofiber/template/html/v3 v3.0.4 // indirect
+	github.com/gofiber/template/v2 v2.1.0 // indirect
 	github.com/gofiber/utils/v2 v2.0.5 // indirect
 	github.com/gohugoio/hugo v0.149.1 // indirect
 	github.com/google/uuid v1.6.0 // indirect
